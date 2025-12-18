@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kanban de Oportunidades - Erro de Rede</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Config -->
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FF2732", /* Overridden to match specific request #FF2732 */
+              "background-light": "#f8f5f5",
+              "background-dark": "#230f10",
+              "brand-blue": "#004481", /* "Plano&Plano" style blue */
+              "text-body": "#414042", /* Requested gray */
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-text-body dark:text-gray-100 flex flex-col h-screen overflow-hidden">
+<!-- Top App Bar: Brand Blue Header -->
+<header class="bg-brand-blue dark:bg-blue-900 text-white shadow-md flex-none z-20">
+<div class="flex items-center justify-between px-4 py-3 h-16">
+<!-- Left Action (Menu) -->
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<!-- Title -->
+<h1 class="text-lg font-bold tracking-tight text-center flex-1 truncate">
+                Kanban de Oportunidades
+            </h1>
+<!-- Right Action (Filter/Search) -->
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">filter_list</span>
+</button>
+</div>
+</header>
+<!-- Main Content: Error State -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 w-full relative overflow-y-auto">
+<!-- Illustration / Icon Area -->
+<div class="w-full max-w-[320px] flex flex-col items-center gap-8 mb-8 animate-fade-in-up">
+<!-- Visual Representation of Network Error -->
+<div class="relative w-48 h-48 flex items-center justify-center rounded-full bg-red-50 dark:bg-red-900/10">
+<!-- Background decorative ring -->
+<div class="absolute inset-0 rounded-full border-4 border-red-100 dark:border-red-900/20"></div>
+<!-- Icon -->
+<span class="material-symbols-outlined text-primary text-[80px]" style="font-variation-settings: 'FILL' 0, 'wght' 200;">
+                    wifi_off
+                </span>
+<!-- Small status badge -->
+<div class="absolute bottom-4 right-4 bg-primary text-white p-2 rounded-full shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">priority_high</span>
+</div>
+</div>
+<!-- Error Message Content -->
+<div class="text-center space-y-3">
+<h2 class="text-2xl font-extrabold text-[#1d0c0d] dark:text-white leading-tight">
+                    Falha na conexão
+                </h2>
+<p class="text-[#414042] dark:text-gray-300 text-base font-medium leading-relaxed max-w-[280px] mx-auto">
+                    Ops! Parece que você está sem conexão ou algo deu errado.
+                </p>
+</div>
+<!-- Action Button -->
+<!-- Using w-full max-w-xs for mobile friendliness -->
+<button class="group w-full max-w-xs h-12 bg-primary hover:bg-red-600 active:scale-[0.98] transition-all duration-200 text-white rounded-lg font-bold text-base shadow-lg shadow-red-200 dark:shadow-none flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-xl group-hover:animate-spin">refresh</span>
+                Tentar Novamente
+            </button>
+<!-- Offline Mode Helper (Optional hint) -->
+<button class="text-sm font-semibold text-brand-blue dark:text-blue-400 hover:underline">
+                Usar modo offline
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-white dark:bg-[#1a1a1a] border-t border-gray-100 dark:border-gray-800 pb-safe pt-2 px-2 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] flex-none z-20">
+<div class="flex justify-around items-center h-[60px]">
+<!-- Item: Início -->
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 hover:text-brand-blue transition-colors group" href="#">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">home</span>
+<span class="text-[10px] font-medium">Início</span>
+</a>
+<!-- Item: Oportunidades (Active) -->
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary relative" href="#">
+<!-- Active Indicator -->
+<div class="absolute -top-2 w-8 h-1 bg-primary rounded-b-full"></div>
+<span class="material-symbols-outlined text-2xl font-bold fill-current" style="font-variation-settings: 'FILL' 1;">view_kanban</span>
+<span class="text-[10px] font-bold">Oportunidades</span>
+</a>
+<!-- Item: Produtos -->
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 hover:text-brand-blue transition-colors group" href="#">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">apartment</span>
+<span class="text-[10px] font-medium">Produtos</span>
+</a>
+<!-- Item: Perfil -->
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-400 hover:text-brand-blue transition-colors group" href="#">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">person</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</div>
+<!-- Safe Area Spacing for iOS Home Indicator -->
+<div class="h-4 w-full"></div>
+</nav>
+</body></html>

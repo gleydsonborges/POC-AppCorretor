@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard do Corretor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#e30613", // Red from screenshot for actions/highlights
+                        "primary-dark": "#b0040e",
+                        "secondary": "#002a5c", // Dark blue from screenshot for headers/nav
+                        "background-light": "#f4f6f8",
+                        "background-dark": "#121212",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e1e1e",
+                        "text-light": "#333333",
+                        "text-dark": "#e5e5e5",
+                        "text-muted-light": "#666666",
+                        "text-muted-dark": "#a3a3a3",
+                        "border-light": "#e2e8f0",
+                        "border-dark": "#333333",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        xl: "1rem",
+                        "2xl": "1.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body antialiased min-h-screen pb-24 text-text-light dark:text-text-dark">
+<div class="h-10 bg-secondary dark:bg-black w-full sticky top-0 z-50 flex items-center justify-between px-6 text-white text-xs font-medium">
+<span>9:41</span>
+<div class="flex items-center gap-1.5">
+<span class="material-icons-round text-sm">signal_cellular_alt</span>
+<span class="material-icons-round text-sm">wifi</span>
+<span class="material-icons-round text-sm">battery_full</span>
+</div>
+</div>
+<header class="bg-secondary text-white px-5 pt-4 pb-8 rounded-b-[2rem] shadow-lg relative z-10">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary font-bold text-xl border-2 border-primary">
+<span class="material-icons-round">home_work</span>
+</div>
+<div>
+<h1 class="text-xl font-bold leading-none">Click</h1>
+<span class="text-xs opacity-80 uppercase tracking-widest font-semibold">Corretor</span>
+</div>
+</div>
+<button class="relative p-2 rounded-full hover:bg-white/10 transition">
+<span class="material-icons-round">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-primary rounded-full border-2 border-secondary"></span>
+</button>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="text-white/80 text-sm mb-1">Bem-vindo de volta,</p>
+<h2 class="text-2xl font-bold">Olá, João!</h2>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-white/30 mb-1">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaH8TF19j5t9Z7_5XIHRPcMoclp8R966eejkin3VnEmN6jJUA22TXNaRZKZzvHDYxwc2XWRBQuDS3mPSsbsItQ-l1Yr23oVwv3BYm2M3dp0ZDNO4dNRCa0hXE1DImfmfm-x6CIQjcbaU3MJ34MIxfkLW1_sg53q2DQw2VFyQTmg7PohO7qBVW4e5yDsC0qtnUmvnXM9NDD7QlyBjzYtzsu9cBx4l9vLLXp_Bg-zabPzcFfQtY-oE7JNEEMDtrxIFOgNrlWFXouzQ"/>
+</div>
+<span class="text-[10px] uppercase font-bold tracking-wide text-white/70">Loja 04</span>
+</div>
+</div>
+</header>
+<main class="px-5 -mt-6 relative z-20 space-y-6">
+<div class="grid grid-cols-3 gap-3">
+<button class="bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm flex flex-col items-center justify-center gap-2 border border-border-light dark:border-border-dark active:scale-95 transition-transform duration-150">
+<div class="w-10 h-10 rounded-lg bg-red-50 dark:bg-red-900/20 flex items-center justify-center text-primary">
+<span class="material-icons-round">view_kanban</span>
+</div>
+<span class="text-xs font-semibold text-center leading-tight">Minhas<br/>Oportunidades</span>
+</button>
+<button class="bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm flex flex-col items-center justify-center gap-2 border border-border-light dark:border-border-dark active:scale-95 transition-transform duration-150">
+<div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-secondary dark:text-blue-300">
+<span class="material-icons-round">apartment</span>
+</div>
+<span class="text-xs font-semibold text-center leading-tight">Espelho de<br/>Vendas</span>
+</button>
+<button class="bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm flex flex-col items-center justify-center gap-2 border border-border-light dark:border-border-dark active:scale-95 transition-transform duration-150">
+<div class="w-10 h-10 rounded-lg bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-600 dark:text-green-400">
+<span class="material-icons-round">calculate</span>
+</div>
+<span class="text-xs font-semibold text-center leading-tight">Simulador<br/>Rápido</span>
+</button>
+</div>
+<section>
+<div class="flex justify-between items-center mb-3">
+<h3 class="font-bold text-lg text-secondary dark:text-white">Novidades</h3>
+<a class="text-xs font-semibold text-primary hover:underline" href="#">Ver tudo</a>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border-l-4 border-l-primary p-4 border border-y-border-light border-r-border-light dark:border-y-border-dark dark:border-r-border-dark relative overflow-hidden">
+<span class="material-icons-round absolute -right-4 -bottom-4 text-[5rem] text-primary opacity-5 select-none pointer-events-none">campaign</span>
+<div class="flex items-start gap-3 relative z-10">
+<div class="min-w-[24px] mt-0.5">
+<span class="material-icons-round text-primary">error</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-primary text-sm mb-1">Proposta Aprovada!</h4>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark leading-relaxed mb-3">
+                            A cliente <strong class="text-text-light dark:text-text-dark">Carolina Santos</strong> teve a proposta aprovada. Prepare a documentação de assinatura.
+                        </p>
+<button class="bg-secondary text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-opacity-90 transition shadow-sm w-full sm:w-auto">
+                            Ver Detalhes
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-center mb-3">
+<h3 class="font-bold text-lg text-secondary dark:text-white">Dicas de Venda</h3>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-md group">
+<div class="absolute inset-0 bg-gradient-to-r from-secondary/90 to-secondary/40 z-10"></div>
+<img alt="Modern building" class="w-full h-32 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxVbLaFTnDVsbzuvNkCsWG33iNSXV17WfMon3yBm-bwmkch9mQ4IhCt-vwiNuwFjM9KvWGPm4wCV2sEjV2F_dqvsEzL-_pcqGc6sVRBNiBYIyhel5VwgzNvzY4uG2iu-OD9VejxAf22e_HFJfPMPZs9weMGvakrBMXCY_eVPZ_U6nCG4bC0hL2lyvqzkdwO8KkSQhm_a6kdTJmEm8KT4lK5zyyXaFu0w0dgdteJk5ZpK_UH_8JsrN9gsq9yDbhUzqwYkqWrA09UA"/>
+<div class="absolute inset-0 z-20 p-4 flex flex-col justify-between">
+<h4 class="text-white font-bold text-lg leading-tight max-w-[70%]">Como apresentar um empreendimento de alto padrão</h4>
+<div class="flex justify-end">
+<button class="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded shadow-sm flex items-center gap-1 group-hover:bg-primary-dark transition-colors">
+                            Ler Dica
+                            <span class="material-icons-round text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-center mb-3">
+<h3 class="font-bold text-lg text-secondary dark:text-white">Últimas Oportunidades</h3>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-0.5 rounded-full">5 novas</span>
+</div>
+<div class="space-y-3">
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Client" class="w-12 h-12 rounded-full object-cover border-2 border-white dark:border-surface-dark shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxx8iRR_pj5v2s1jnwx4pkTeaLj9876VFY2f_whtFonm0asmUZphzMvxIMOaHKu7YJcrPoTQ5o_aw7DUasiY4b80n1DEXybNjjU4fNUDqIa9doh0vXOQKai-9SXmNem3-TazSN4ko8WGeuJtegC4uI2UeS0Tey_OJgrsI8oiA3uwKk6la0T378OXwbA2hbRXXhyZ-NBfa41EBjw10rp68mghKtk_8dGZsNbDM_Jxj_ZjOG4RXHFdCU3MYoIgpIELe1t9HFlUmZvg"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 bg-green-500 rounded-full border-2 border-white dark:border-surface-dark flex items-center justify-center">
+<span class="material-icons-round text-[10px] text-white">check</span>
+</span>
+</div>
+<div>
+<h5 class="font-bold text-sm text-text-light dark:text-text-dark">Carolina Santos</h5>
+<div class="flex items-center gap-1 text-xs text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[12px]">monetization_on</span>
+<span class="font-medium text-secondary dark:text-blue-300">R$ 320.000</span>
+</div>
+<div class="flex items-center gap-1 text-[10px] text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[10px]">location_on</span>
+                                Reserva no Itaim
+                            </div>
+</div>
+</div>
+<button class="text-text-muted-light dark:text-text-muted-dark hover:text-primary transition">
+<span class="material-icons-round">chevron_right</span>
+</button>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-border-light dark:border-border-dark flex items-center justify-between opacity-90">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Client" class="w-12 h-12 rounded-full object-cover border-2 border-white dark:border-surface-dark shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwi9WNsYdVpVGJM-vsINpP-LdXr0u_CITw4hz3AHZDqlRMINw70W5xCkhLMq2A7pn8Slz3P0PnA5jI89JI7EJ8s7dUNgMiMd0plePUNCblkjaiwlsMWfUCQwwdBfh2scTbHxua00bjnMXKllfCNHTQHoFWk37WYIYlG_wi376oq2izHKTVf4wlmlavpal6Mcpb6_M1jOkWiCCUMp4WnJO4nNtGpj8Hulzhw30PxUqvlQMeTcWypSUyuPJW7N6BmpVL4E4cq3Cugw"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 bg-yellow-500 rounded-full border-2 border-white dark:border-surface-dark flex items-center justify-center">
+<span class="material-icons-round text-[10px] text-white">schedule</span>
+</span>
+</div>
+<div>
+<h5 class="font-bold text-sm text-text-light dark:text-text-dark">Lucas Pereira</h5>
+<div class="flex items-center gap-1 text-xs text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[12px]">monetization_on</span>
+<span class="font-medium text-secondary dark:text-blue-300">R$ 280.000</span>
+</div>
+<div class="flex items-center gap-1 text-[10px] text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[10px]">location_on</span>
+                                Pátio Villa Luz
+                            </div>
+</div>
+</div>
+<button class="text-text-muted-light dark:text-text-muted-dark hover:text-primary transition">
+<span class="material-icons-round">chevron_right</span>
+</button>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-border-light dark:border-border-dark flex items-center justify-between opacity-90">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Client" class="w-12 h-12 rounded-full object-cover border-2 border-white dark:border-surface-dark shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD14RLJpyiub6avlcslMEG35di4Fd4R8av05XQOoQu_O43vBVgQsVmNaCOYzCQbJHWhe-XrjuKIWJ1O_TnmByOo2eElHwUyNytDn9dDR2dKYPuFecBqRTVHsSgNn_8LwM6oKpiJ28a62rbzNKgG_EvqUcazm_N2nybZiHH0j3FReR6Qokur7T42Unz3SSQ2rR44UKJwiWoJadyPl52owqrOmj3WBPZARRzZnsWM_p4hUAkjDq-klApCkqTrBL0C-dDnqetkytEVCQ"/>
+</div>
+<div>
+<h5 class="font-bold text-sm text-text-light dark:text-text-dark">Ana Souza</h5>
+<div class="flex items-center gap-1 text-xs text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[12px]">monetization_on</span>
+<span class="font-medium text-secondary dark:text-blue-300">R$ 350.000</span>
+</div>
+<div class="flex items-center gap-1 text-[10px] text-text-muted-light dark:text-text-muted-dark mt-0.5">
+<span class="material-icons-round text-[10px]">location_on</span>
+                                Vila Matilde
+                            </div>
+</div>
+</div>
+<button class="text-text-muted-light dark:text-text-muted-dark hover:text-primary transition">
+<span class="material-icons-round">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="mt-4 flex justify-center">
+<button class="flex items-center text-xs font-semibold text-text-muted-light dark:text-text-muted-dark">
+                     Arraste para ver mais <span class="material-icons-round text-sm ml-1">expand_more</span>
+</button>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-surface-light dark:bg-surface-dark border-t border-border-light dark:border-border-dark pb-6 pt-3 px-6 z-50 shadow-[0_-5px_10px_rgba(0,0,0,0.05)]">
+<div class="flex justify-between items-center">
+<button class="flex flex-col items-center gap-1 text-primary w-14">
+<span class="material-icons-round text-2xl">home_filled</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-muted-light dark:text-text-muted-dark hover:text-secondary dark:hover:text-white transition w-14">
+<span class="material-icons-round text-2xl">view_kanban</span>
+<span class="text-[10px] font-medium">Oportun.</span>
+</button>
+<button class="flex flex-col items-center justify-center -mt-8">
+<div class="w-14 h-14 rounded-full bg-secondary text-white shadow-lg shadow-blue-900/30 flex items-center justify-center border-4 border-background-light dark:border-background-dark">
+<span class="material-icons-round text-2xl">apartment</span>
+</div>
+<span class="text-[10px] font-medium mt-1 text-secondary dark:text-white font-bold">Espelho</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-muted-light dark:text-text-muted-dark hover:text-secondary dark:hover:text-white transition w-14">
+<span class="material-icons-round text-2xl">people</span>
+<span class="text-[10px] font-medium">Leads</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-muted-light dark:text-text-muted-dark hover:text-secondary dark:hover:text-white transition w-14">
+<span class="material-icons-round text-2xl">menu</span>
+<span class="text-[10px] font-medium">Menu</span>
+</button>
+</div>
+</nav>
+
+</body></html>

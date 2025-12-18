@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kanban de Oportunidades - Vazio</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF2732", // Specified Red
+                        "brand-blue": "#004899", // Typical Real Estate Corporate Blue (Plano&Plano inspired)
+                        "text-grey": "#414042", // Specified Grey
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom safe area for iOS PWA */
+        .safe-pb {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-grey antialiased selection:bg-primary/20">
+<div class="relative flex h-screen w-full flex-col overflow-hidden bg-background-light dark:bg-background-dark">
+<!-- Top App Bar - Blue Header as requested -->
+<header class="flex w-full flex-col bg-brand-blue pt-safe-top shadow-md z-10">
+<!-- iOS Status Bar Spacer (Simulated for visual) -->
+<div class="h-10 w-full bg-brand-blue/90 lg:hidden"></div>
+<div class="flex items-center justify-between px-4 py-3 text-white">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-white/10 active:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">menu</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-white">Oportunidades</h1>
+<div class="flex size-10 items-center justify-center">
+<!-- Placeholder for potential right action like filter or search -->
+<span class="material-symbols-outlined text-white/80" style="font-size: 24px;">filter_list</span>
+</div>
+</div>
+<!-- Simple Tab Indicator (Optional for context) -->
+<div class="flex w-full px-4 mt-2">
+<div class="flex-1 border-b-4 border-white pb-2 text-center text-sm font-bold text-white">Kanban</div>
+<div class="flex-1 border-b-4 border-white/30 pb-2 text-center text-sm font-medium text-white/70">Lista</div>
+</div>
+</header>
+<!-- Main Content: Empty State -->
+<main class="flex flex-1 flex-col items-center justify-center px-6 py-8 overflow-y-auto">
+<div class="flex w-full max-w-[360px] flex-col items-center gap-8 animate-fade-in-up">
+<!-- Illustration -->
+<div class="relative flex h-48 w-48 items-center justify-center rounded-full bg-slate-50 dark:bg-slate-800">
+<!-- Abstract simple illustration using circles and icons for lightweight loading -->
+<div class="absolute inset-0 rounded-full bg-brand-blue/5 dark:bg-white/5"></div>
+<div class="absolute h-32 w-32 rounded-full bg-brand-blue/10 dark:bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-brand-blue/40 dark:text-white/40" style="font-size: 64px;">folder_open</span>
+</div>
+<!-- Small decorative element -->
+<div class="absolute top-8 right-8 h-8 w-8 rounded-full bg-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white" style="font-size: 16px;">question_mark</span>
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center gap-2 text-center">
+<h2 class="text-xl font-bold leading-tight text-text-grey dark:text-white">
+                        Nenhuma oportunidade encontrada
+                    </h2>
+<p class="text-sm font-normal leading-relaxed text-text-grey/80 dark:text-white/70 max-w-[280px]">
+                        Que tal criar uma nova? Adicione clientes e comece a gerenciar suas vendas.
+                    </p>
+</div>
+<!-- Primary CTA -->
+<button class="group relative flex h-12 w-full items-center justify-center gap-2 overflow-hidden rounded-lg bg-primary px-6 text-white shadow-lg shadow-primary/30 transition-all hover:bg-red-600 active:scale-95 active:shadow-none">
+<span class="material-symbols-outlined" style="font-size: 20px;">add_circle</span>
+<span class="text-base font-bold tracking-wide">Adicionar Oportunidade</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="flex w-full items-center justify-between border-t border-slate-200 bg-background-light px-6 pb-6 pt-3 dark:border-slate-800 dark:bg-background-dark safe-pb shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-brand-blue transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-size: 24px;">home</span>
+<span class="text-[10px] font-medium tracking-wide">Início</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-brand-blue" href="#">
+<span class="material-symbols-outlined filled" style="font-size: 24px;">view_kanban</span>
+<span class="text-[10px] font-bold tracking-wide">Oportunidades</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-brand-blue transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-size: 24px;">apartment</span>
+<span class="text-[10px] font-medium tracking-wide">Produtos</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-brand-blue transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-size: 24px;">person</span>
+<span class="text-[10px] font-medium tracking-wide">Perfil</span>
+</a>
+</nav>
+</div>
+</body></html>
